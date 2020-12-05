@@ -8,8 +8,9 @@ POST /profile (수진)
 
 
 <둘러보기>
+
 GET /main
-{story : [storyIdx, image, title],
+-> {story : [storyIdx, image, title],
   feed : [feedIdx, tagIdx, image, title, contents, bookmarkCount, isBookmarked]}
 
 GET /main/story (수진)
