@@ -11,6 +11,7 @@ POST /profile (수진)
 
 GET /main
 -> {story : [storyIdx, image, title],
+<br/>
     feed : [feedIdx, tagIdx, image, title, contents, bookmarkCount, isBookmarked]}
 
 GET /main/story (수진)
