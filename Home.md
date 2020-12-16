@@ -2,7 +2,7 @@ Welcome to the Picknic-Server wiki!
 
 # 📃API 명세서📃
 
-📎 BASE URL :
+📎 BASE URL : http://13.124.67.93:3000/
  
 ### Profile
 * [GET(수진) - 마이페이지 프로필 불러오기](https://github.com/ON-SOPT-Team10/Picknic-Server/wiki/%5BGET%5D(%EC%88%98%EC%A7%84)-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
